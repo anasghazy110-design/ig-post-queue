@@ -104,7 +104,9 @@
    "paths": [
     "media/20261123125614-1dd5da/1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "18176399476418501",
+   "published_at": 1795946433
   },
   {
    "id": "20261123125629-1f4f84",
