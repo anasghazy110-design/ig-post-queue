@@ -953,7 +953,9 @@
    "paths": [
     "media/20261127184407-90b9bf/1.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Unsupported get request. Object with ID '17841400320574467' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+   "attempts": 1
   },
   {
    "id": "20261127184407-90b9bf-fb_story",
@@ -968,7 +970,10 @@
    "paths": [
     "media/20261127184407-90b9bf/s1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "1134279936043298",
+   "published_at": 1796306419,
+   "done_count": 1
   },
   {
    "id": "20261127184407-90b9bf-ig_story",
@@ -983,7 +988,9 @@
    "paths": [
     "media/20261127184407-90b9bf/s1.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Unsupported post request. Object with ID '17841400320574467' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+   "attempts": 1
   },
   {
    "id": "20261127184423-36c45f-ig_post",
