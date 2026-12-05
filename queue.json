@@ -1052,9 +1052,9 @@
     "media/20261205125242-091217/5.jpg",
     "media/20261205125242-091217/6.jpg"
    ],
-   "status": "pending",
+   "status": "failed",
    "error": "Unsupported get request. Object with ID '17841400320574467' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "id": "20261205125242-091217-fb_story",
@@ -1107,9 +1107,9 @@
     "media/20261205125242-091217/s5.jpg",
     "media/20261205125242-091217/s6.jpg"
    ],
-   "status": "pending",
+   "status": "failed",
    "error": "Unsupported post request. Object with ID '17841400320574467' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "id": "20261205125321-4aa95a-ig_post",
