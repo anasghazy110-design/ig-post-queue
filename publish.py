@@ -103,10 +103,11 @@ def publish_fb_story(item, token):
 
 
 def remove_unused_images(q):
-    """Delete image files of finished items, unless a still-pending item uses the same files."""
+    """Delete image files of published items, unless a pending or failed item uses the same files
+    (a failed item keeps its images so it can be retried from the app)."""
     keep = set()
     for it in q.get("posts", []):
-        if it and it.get("status") == "pending":
+        if it and it.get("status") in ("pending", "failed"):
             keep.update(it.get("paths", []))
     for it in q.get("posts", []):
         if it and it.get("status") == "published":
