@@ -1107,11 +1107,11 @@
     "media/20261205125242-091217/s5.jpg",
     "media/20261205125242-091217/s6.jpg"
    ],
-   "status": "pending",
-   "ig_media_id": "18150364144570568",
-   "error": "The requested resource does not exist",
+   "status": "published",
+   "ig_media_id": "18134390221827644",
    "attempts": 1,
-   "done_count": 2
+   "done_count": 6,
+   "published_at": 1796476547
   },
   {
    "id": "20261205125321-4aa95a-ig_post",
