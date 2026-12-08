@@ -1510,9 +1510,10 @@
    "paths": [
     "media/20261205125705-dd2460/1.jpg"
    ],
-   "status": "pending",
-   "error": "Application request limit reached",
-   "attempts": 1
+   "status": "published",
+   "attempts": 1,
+   "ig_media_id": "17992325246878256",
+   "published_at": 1796746210
   },
   {
    "id": "20261205125705-dd2460-fb_story",
