@@ -1676,7 +1676,9 @@
     "media/20261205125833-597d7a/3.jpg",
     "media/20261205125833-597d7a/4.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Application request limit reached",
+   "attempts": 1
   },
   {
    "id": "20261205125833-597d7a-fb_story",
@@ -1697,7 +1699,10 @@
     "media/20261205125833-597d7a/s3.jpg",
     "media/20261205125833-597d7a/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "1004800662251930",
+   "published_at": 1796896866,
+   "done_count": 4
   },
   {
    "id": "20261205125833-597d7a-ig_story",
@@ -1718,7 +1723,10 @@
     "media/20261205125833-597d7a/s3.jpg",
     "media/20261205125833-597d7a/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "18212221912335716",
+   "published_at": 1796896896,
+   "done_count": 4
   },
   {
    "id": "20261205125903-eaa525-ig_post",
