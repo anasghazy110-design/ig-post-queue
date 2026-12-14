@@ -2162,9 +2162,10 @@
     "media/20261213111701-ccb15f/3.jpg",
     "media/20261213111701-ccb15f/4.jpg"
    ],
-   "status": "pending",
-   "error": "Application request limit reached",
-   "attempts": 1
+   "status": "published",
+   "attempts": 1,
+   "ig_media_id": "17955931581053500",
+   "published_at": 1797242717
   },
   {
    "id": "20261213111701-ccb15f-fb_story",
