@@ -2354,7 +2354,9 @@
    "paths": [
     "media/20261213111840-d25c43/1.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Application request limit reached",
+   "attempts": 1
   },
   {
    "id": "20261213111840-d25c43-fb_story",
@@ -2369,7 +2371,10 @@
    "paths": [
     "media/20261213111840-d25c43/s1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "1182560354540854",
+   "published_at": 1797350435,
+   "done_count": 1
   },
   {
    "id": "20261213111840-d25c43-ig_story",
@@ -2384,7 +2389,10 @@
    "paths": [
     "media/20261213111840-d25c43/s1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "18176800609461330",
+   "published_at": 1797350443,
+   "done_count": 1
   },
   {
    "id": "20261213111915-a23447-ig_post",
