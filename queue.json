@@ -2540,9 +2540,10 @@
     "media/20261213112024-af33f7/3.jpg",
     "media/20261213112024-af33f7/4.jpg"
    ],
-   "status": "pending",
-   "error": "Application request limit reached",
-   "attempts": 2
+   "status": "published",
+   "attempts": 2,
+   "ig_media_id": "18199642117403889",
+   "published_at": 1797502212
   },
   {
    "id": "20261213112024-af33f7-fb_story",
