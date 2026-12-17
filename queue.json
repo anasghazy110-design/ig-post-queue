@@ -2540,7 +2540,9 @@
     "media/20261213112024-af33f7/3.jpg",
     "media/20261213112024-af33f7/4.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Only photo or video can be accepted as media type.",
+   "attempts": 1
   },
   {
    "id": "20261213112024-af33f7-fb_story",
@@ -2561,7 +2563,10 @@
     "media/20261213112024-af33f7/s3.jpg",
     "media/20261213112024-af33f7/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "1146154484849924",
+   "published_at": 1797501639,
+   "done_count": 4
   },
   {
    "id": "20261213112024-af33f7-ig_story",
@@ -2582,7 +2587,10 @@
     "media/20261213112024-af33f7/s3.jpg",
     "media/20261213112024-af33f7/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "18124566712751440",
+   "published_at": 1797501667,
+   "done_count": 4
   },
   {
    "id": "20261213112059-2d3063-ig_post",
