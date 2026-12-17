@@ -2541,8 +2541,8 @@
     "media/20261213112024-af33f7/4.jpg"
    ],
    "status": "pending",
-   "error": "Only photo or video can be accepted as media type.",
-   "attempts": 1
+   "error": "Application request limit reached",
+   "attempts": 2
   },
   {
    "id": "20261213112024-af33f7-fb_story",
