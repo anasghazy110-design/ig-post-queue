@@ -3866,7 +3866,9 @@
    "paths": [
     "media/20261221172934-0d47ae/1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "17871380484677730",
+   "published_at": 1798387230
   },
   {
    "id": "20261221172934-0d47ae-fb_story",
@@ -3881,7 +3883,10 @@
    "paths": [
     "media/20261221172934-0d47ae/s1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "1650822576845226",
+   "published_at": 1798387235,
+   "done_count": 1
   },
   {
    "id": "20261221172934-0d47ae-ig_story",
@@ -3896,7 +3901,10 @@
    "paths": [
     "media/20261221172934-0d47ae/s1.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "18143434873760628",
+   "published_at": 1798387243,
+   "done_count": 1
   },
   {
    "id": "20261221173006-4aa1ea-ig_post",
