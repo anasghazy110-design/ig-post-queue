@@ -5003,9 +5003,11 @@
    "paths": [
     "media/20261225114742-2279e8/s1.jpg"
    ],
-   "status": "pending",
-   "error": "Missing or invalid image file",
-   "attempts": 1
+   "status": "published",
+   "attempts": 1,
+   "ig_media_id": "2343475769769112",
+   "published_at": 1798459521,
+   "done_count": 1
   },
   {
    "id": "20261225114742-2279e8-ig_story",
