@@ -4173,7 +4173,9 @@
     "media/20261221173212-c50ba2/3.jpg",
     "media/20261221173212-c50ba2/4.jpg"
    ],
-   "status": "pending"
+   "status": "pending",
+   "error": "Media ID is not available",
+   "attempts": 1
   },
   {
    "id": "20261221173212-c50ba2-fb_story",
@@ -4194,7 +4196,10 @@
     "media/20261221173212-c50ba2/s3.jpg",
     "media/20261221173212-c50ba2/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "4796603840660008",
+   "published_at": 1798624855,
+   "done_count": 4
   },
   {
    "id": "20261221173212-c50ba2-ig_story",
@@ -4215,7 +4220,10 @@
     "media/20261221173212-c50ba2/s3.jpg",
     "media/20261221173212-c50ba2/s4.jpg"
    ],
-   "status": "pending"
+   "status": "published",
+   "ig_media_id": "17965205118277750",
+   "published_at": 1798624899,
+   "done_count": 4
   },
   {
    "id": "20261221173243-b64605-ig_post",
