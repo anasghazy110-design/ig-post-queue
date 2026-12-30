@@ -4173,9 +4173,10 @@
     "media/20261221173212-c50ba2/3.jpg",
     "media/20261221173212-c50ba2/4.jpg"
    ],
-   "status": "pending",
-   "error": "Media ID is not available",
-   "attempts": 1
+   "status": "published",
+   "attempts": 1,
+   "ig_media_id": "18056185532608302",
+   "published_at": 1798625143
   },
   {
    "id": "20261221173212-c50ba2-fb_story",
